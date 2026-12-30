@@ -32,3 +32,4 @@ artifacts/tables/*
 artifacts/pitch_expectations/*
 artifacts/ssac27_tradeoff/*
 !artifacts/**/.gitkeep
+artifacts/publication_exploratory/*
